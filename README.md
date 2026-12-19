@@ -1,7 +1,3 @@
-<p align="center">
-<img src="https://link.jabbar.id/cover.jpg" alt="Cover Image"/>
-</p>
-
 # Hi there, ジャッバルと申します 👋
 
 I’m **Jabbar Ali Panggabean**, a full-stack engineer building systems that *work*, *scale*, and *deliver with quiet confidence*.
@@ -16,8 +12,6 @@ I favour clarity, reliability, and technology that actually delivers.
 * **Technical Background**: Experienced with backend frameworks like Golang, Python, Node.js, and Laravel; frontend stacks such as React, Next.js, Tailwind, and Vite; and infrastructure tools like AWS, Docker, CI/CD, Redis, and NATS. Also familiar with YOLOv8, OpenCV, Unity, MQTT, and BLE.
 <br>
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,golang,python,aws,docker,unity,vite&perline=10" alt="Tech Icons"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jabbar-app&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph"/>
 
 ## Links
 

@@ -8,7 +8,6 @@ In 2012, I built my first app as a Computer Science student using C# and PHP. No
 * **Mostly building with**: TypeScript · Rust
 * **Languages**: English · Bahasa Indonesia · 日本語 (N4)
 * **Location**: Tokyo & Worldwide
-<br>
 
 ## Links
 
